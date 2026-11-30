@@ -2,6 +2,6 @@ module github.com/mtgo-labs/middlewares/timeout
 
 go 1.26.2
 
-require github.com/mtgo-labs/mtgo v0.25.0
+require github.com/mtgo-labs/mtgo v0.26.0
 
-require github.com/klauspost/compress v1.20.3 // indirect
+require github.com/klauspost/compress v1.20.5 // indirect
