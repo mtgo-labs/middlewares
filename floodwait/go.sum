@@ -1,4 +1,4 @@
-github.com/klauspost/compress v1.20.3 h1:zWNoFqq/lSuYQRim3dUXlXeA0IqwuZGicdG5ZTfY5j4=
-github.com/klauspost/compress v1.20.3/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
-github.com/mtgo-labs/mtgo v0.25.0 h1:BGvElV7flLhcTW4KfKuObyqhxw1Er4321T3WdkMw2SY=
-github.com/mtgo-labs/mtgo v0.25.0/go.mod h1:CkeeLsibFGPOpaZ27zYaLtmskpy6hYfGLfmEOzNwm64=
+github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
+github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/mtgo-labs/mtgo v0.27.0 h1:ocFZQYQjGTiXpF79cp2s52BsBJ0EnPY6pay5etRbcT0=
+github.com/mtgo-labs/mtgo v0.27.0/go.mod h1:S4NwZOzrTtHNDLJsLXz3XYjo9G96KBKp1PaFHZ2Dg+I=
